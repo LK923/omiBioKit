@@ -10,6 +10,9 @@
   <img src="https://raw.githubusercontent.com/LK923/omiBioKit/main/examples/assets/logo.png" alt="Logo" width="500"/>
 </p>
 
+## News
+**omiBio** now supports online sequence alignment via BLAST. This feature is implemented using Python’s native requests library, with no additional dependencies required. Warning: this feature is currently non-production ready. Contact via linkaiwen048@gmail.com to report any issues.
+
 ## Introduction
 **omiBio** is a lightweight, user-friendly Python toolkit for bioinformatics — ideal for education, research, and rapid prototyping.
 

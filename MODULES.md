@@ -24,6 +24,12 @@
   - seq_interval.py
 
 
+### blast/
+  - blast.py
+  - putBlast.py
+  - xmlResult.py
+
+
 ### cli/
   - random_fasta_cli.py
 
