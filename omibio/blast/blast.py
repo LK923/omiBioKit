@@ -1,4 +1,4 @@
-from xmlResult import XMLResult
+from omibio.blast.xmlResult import XMLResult
 from typing import Literal
 import re
 import requests

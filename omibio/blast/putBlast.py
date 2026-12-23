@@ -1,4 +1,4 @@
-from blast import Blast, BlastError
+from omibio.blast.blast import Blast, BlastError
 from omibio.sequence import Sequence
 import requests
 import re

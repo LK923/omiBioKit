@@ -8,7 +8,7 @@ def main():
         r"/data/e_coli_c600_fragment.fasta"
     ).seqs[0][0:1000]
     put_blast(seq).query({"indicate": True}).hits_to_json(
-        r"/home/kaiwen/omiBioKit/constructing/blast/result.json"
+        r"/home/kaiwen/omiBioKit/constructing/result.json"
     )
 
 

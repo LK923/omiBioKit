@@ -1,0 +1,117 @@
+[
+    {
+        "num": "1",
+        "id": "gi|3401016604|emb|OZ554474.1|",
+        "accession": "OZ554474",
+        "sciname": "Escherichia coli",
+        "title": "Escherichia coli isolate AF468 genome assembly, chromosome: 1",
+        "hsps": [
+            {
+                "num": "1",
+                "bit-score": "1804.66",
+                "score": "2000",
+                "evalue": "0",
+                "identity": "1000",
+                "query_from": "1",
+                "query_to": "1000",
+                "query_strand": "Plus",
+                "hit_from": "1749840",
+                "hit_to": "1748841",
+                "hit_strand": "Minus",
+                "align_len": "1000"
+            }
+        ]
+    },
+    {
+        "num": "2",
+        "id": "gi|3401015401|emb|OZ553301.1|",
+        "accession": "OZ553301",
+        "sciname": "Escherichia coli",
+        "title": "Escherichia coli isolate AF264 genome assembly, chromosome: 1",
+        "hsps": [
+            {
+                "num": "1",
+                "bit-score": "1804.66",
+                "score": "2000",
+                "evalue": "0",
+                "identity": "1000",
+                "query_from": "1",
+                "query_to": "1000",
+                "query_strand": "Plus",
+                "hit_from": "3772151",
+                "hit_to": "3773150",
+                "hit_strand": "Plus",
+                "align_len": "1000"
+            }
+        ]
+    },
+    {
+        "num": "3",
+        "id": "gi|3430044143|dbj|AP050574.1|",
+        "accession": "AP050574",
+        "sciname": "Escherichia coli",
+        "title": "Escherichia coli TBST07 DNA, complete genome",
+        "hsps": [
+            {
+                "num": "1",
+                "bit-score": "1804.66",
+                "score": "2000",
+                "evalue": "0",
+                "identity": "1000",
+                "query_from": "1",
+                "query_to": "1000",
+                "query_strand": "Plus",
+                "hit_from": "1",
+                "hit_to": "1000",
+                "hit_strand": "Plus",
+                "align_len": "1000"
+            }
+        ]
+    },
+    {
+        "num": "4",
+        "id": "gi|3400986457|emb|OZ550972.1|",
+        "accession": "OZ550972",
+        "sciname": "Escherichia coli",
+        "title": "Escherichia coli isolate NB313 genome assembly, chromosome: 1",
+        "hsps": [
+            {
+                "num": "1",
+                "bit-score": "1804.66",
+                "score": "2000",
+                "evalue": "0",
+                "identity": "1000",
+                "query_from": "1",
+                "query_to": "1000",
+                "query_strand": "Plus",
+                "hit_from": "4254052",
+                "hit_to": "4255051",
+                "hit_strand": "Plus",
+                "align_len": "1000"
+            }
+        ]
+    },
+    {
+        "num": "5",
+        "id": "gi|3430011374|dbj|AP050562.1|",
+        "accession": "AP050562",
+        "sciname": "Escherichia coli",
+        "title": "Escherichia coli Ejisu 18 DNA, complete genome",
+        "hsps": [
+            {
+                "num": "1",
+                "bit-score": "1804.66",
+                "score": "2000",
+                "evalue": "0",
+                "identity": "1000",
+                "query_from": "1",
+                "query_to": "1000",
+                "query_strand": "Plus",
+                "hit_from": "1556211",
+                "hit_to": "1557210",
+                "hit_strand": "Plus",
+                "align_len": "1000"
+            }
+        ]
+    }
+]
