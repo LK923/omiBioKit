@@ -41,6 +41,11 @@ class SeqCollections:
         return self._entries
 
     @property
+    def seqs(self) -> list[Sequence | Polypeptide]:
+        """Return a list of sequences in the collection."""
+        return [e.seq for e in self._entries.values()]
+
+    @property
     def source(self):
         """Return the source information."""
         return self._source
@@ -70,10 +75,6 @@ class SeqCollections:
     def seq_ids(self) -> list[str]:
         """Return a list of sequence IDs in the collection."""
         return list(self._entries.keys())
-
-    def seqs(self) -> list[Sequence | Polypeptide]:
-        """Return a list of sequences in the collection."""
-        return [e.seq for e in self._entries.values()]
 
     def entry_list(self) -> list[SeqEntry]:
         """Return a list of SeqEntry objects in the collection."""

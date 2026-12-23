@@ -90,7 +90,7 @@ def main():
     import omibio as ob
     seqs = ob.read_fasta(
         "./examples/data/example_single_long_seq.fasta"
-    ).seqs()
+    ).seqs
     result = ob.find_orfs(seqs[0], min_length=6)
     result.to_csv("./examples/output/to_csv_gc.tsv")
     print("./examples/output/to_csv_gc.tsv")

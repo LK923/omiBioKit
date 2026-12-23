@@ -89,7 +89,7 @@ class TestSeqCollections:
         e1 = self.make_entry("a", "AA")
         e2 = self.make_entry("b", "BB", is_pep=True)
         sc = SeqCollections(entries=[e1, e2], source="test")
-        seqs = sc.seqs()
+        seqs = sc.seqs
         assert e1.seq in seqs
         assert e2.seq in seqs
 

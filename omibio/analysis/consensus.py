@@ -86,7 +86,7 @@ def find_consensus(
 def main():
     from omibio.io.read_fasta import read_fasta
     input_file = r"./examples/data/example_short_seqs.fasta"
-    sequences = read_fasta(input_file).seqs()
+    sequences = read_fasta(input_file).seqs
     consensus = find_consensus(sequences, as_rna=False)
     print(consensus)
 

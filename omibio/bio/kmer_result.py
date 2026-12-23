@@ -105,7 +105,7 @@ def main():
     import omibio as ob
     seqs = ob.read_fasta(
         "./examples/data/example_single_long_seq.fasta"
-    ).seqs()
+    ).seqs
     result = ob.kmer(seqs[0], 2, seq_id='test')
     result.to_csv("./examples/output/kmer_to_csv.csv")
 
